@@ -1,0 +1,50 @@
+{
+  "type": "component",
+  "name": "file-input1",
+  "children": [
+    {
+      "name": "h1",
+      "nodeName": "h1",
+      "elementId": "",
+      "attributes": [
+        {
+          "property": "data-id",
+          "value": "AsMZ_l"
+        }
+      ],
+      "classList": [],
+      "conditionalClasses": [],
+      "conditionalStyles": [],
+      "contentType": "text",
+      "displayExpression": "",
+      "events": {},
+      "iterate": {
+        "array": "",
+        "variable": "",
+        "trackByIndex": false
+      },
+      "styles": [],
+      "children": [
+        {
+          "name": "text",
+          "nodeName": "text",
+          "textContent": "h1",
+          "evaluate": false
+        }
+      ],
+      "comments": ""
+    }
+  ],
+  "variables": [
+    {
+      "name": "test",
+      "description": "",
+      "type": "property",
+      "value": ""
+    }
+  ],
+  "bindings": [],
+  "modules": [],
+  "styles": [],
+  "directories": null
+}
